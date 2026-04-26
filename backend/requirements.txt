@@ -1,0 +1,10 @@
+flask==3.0.0
+gunicorn==21.2.0
+flask-cors==4.0.0
+py360convert==0.1.0
+cloudinary==1.39.0
+firebase-admin==6.4.0
+Pillow==10.2.0
+numpy==1.23.5
+opencv-python-headless==4.9.0.80
+stripe==8.0.0
